@@ -1,0 +1,907 @@
+{
+    "Leaderboards": {
+        "First Clears": [
+            {
+                "LV": 20,
+                "Date": "30-11-2022",
+                "Player": "Galaxymaster",
+                "Map": "Ghoul",
+                "Category": "Tech",
+                "Total Players": 18
+            },
+            {
+                "LV": 21,
+                "Date": "02-07-2022",
+                "Player": "BdRd",
+                "Map": "An Artifice",
+                "Category": "Tech",
+                "Total Players": 17
+            },
+            {
+                "LV": 22,
+                "Date": "11-11-2022",
+                "Player": "WDG_Piepkicks",
+                "Map": "Darkness Looms",
+                "Category": "Jumps",
+                "Total Players": 13
+            },
+            {
+                "LV": 23,
+                "Date": "24-07-2022",
+                "Player": "Miitchel",
+                "Map": "Maniera",
+                "Category": "Misc.",
+                "Total Players": 10
+            },
+            {
+                "LV": 24,
+                "Date": "26-06-2023",
+                "Player": "Pancake992",
+                "Map": "Sweet Compote",
+                "Category": "Jumps",
+                "Total Players": 8
+            },
+            {
+                "LV": 25,
+                "Date": "13-06-2024",
+                "Player": "Pancake992",
+                "Map": "Mariana Trench Town Of Atlanta",
+                "Category": "Vibro",
+                "Total Players": 8
+            },
+            {
+                "LV": 26,
+                "Date": "10-06-2024",
+                "Player": "BdRd",
+                "Map": "Angel Shot",
+                "Category": "Misc.",
+                "Total Players": 7
+            },
+            {
+                "LV": 27,
+                "Date": "13-07-2024",
+                "Player": "BdRd",
+                "Map": "Berserkerz' Warfare 345",
+                "Category": "Tech",
+                "Total Players": 4
+            },
+            {
+                "LV": 28,
+                "Date": "09-12-2024",
+                "Player": "Holykaes",
+                "Map": "Omgyjya Switch 7",
+                "Category": "Tech",
+                "Total Players": 2
+            },
+            {
+                "LV": 29,
+                "Date": "24-01-2025",
+                "Player": "BdRd",
+                "Map": "I Should Be Over All The Butterflies",
+                "Category": "Tech",
+                "Total Players": 2
+            },
+            {
+                "LV": 30,
+                "Date": "07-04-2025",
+                "Player": "BdRd",
+                "Map": "Take A Hint",
+                "Category": "Tech",
+                "Total Players": 1
+            },
+            {
+                "LV": 31,
+                "Date": "26-08-2026",
+                "Player": "BdRd",
+                "Map": "1 Minute Freestyle",
+                "Category": "Tech",
+                "Total Players": 2
+            },
+            {
+                "LV": 32,
+                "Date": "01-08-2026",
+                "Player": "BdRd",
+                "Map": "Take A Hint",
+                "Category": "Tech",
+                "Total Players": 1
+            }
+        ],
+        "Category Leaderboard": [
+            {
+                "Category": "Vibro",
+                "Player": "Mangled",
+                "LV": 26,
+                "Map": "Corrupted",
+                "Date": "01-12-2026"
+            },
+            {
+                "Category": "Jumps",
+                "Player": "Pancake992",
+                "LV": 27,
+                "Map": "[][][][][][][][][][][][][][][][][][][][][][][][]",
+                "Date": "20-09-2024"
+            },
+            {
+                "Category": "Streams",
+                "Player": "Tapir",
+                "LV": 27,
+                "Map": "Tau The Song",
+                "Date": "25-10-2026"
+            },
+            {
+                "Category": "Tech",
+                "Player": "BdRd",
+                "LV": 32,
+                "Map": "Take A Hint",
+                "Date": "01-08-2026"
+            },
+            {
+                "Category": "Misc.",
+                "Player": "Tapir",
+                "LV": 31,
+                "Map": "ＰＡＰＥＲＣＵＴＳ",
+                "Date": "18-11-2026"
+            }
+        ],
+        "Players Leaderboard": [
+            {
+                "Player": "BdRd",
+                "CPP": 650289,
+                "LV": 32,
+                "Type": "Tech/Misc.",
+                "Passes": 512
+            },
+            {
+                "Player": "Holykaes",
+                "CPP": 285494,
+                "LV": 29,
+                "Type": "Misc./Tech",
+                "Passes": 403
+            },
+            {
+                "Player": "Tapir",
+                "CPP": 158697,
+                "LV": 31,
+                "Type": "Balanced",
+                "Passes": 1092
+            },
+            {
+                "Player": "Pancake992",
+                "CPP": 94228,
+                "LV": 27,
+                "Type": "Vibro/Jumps",
+                "Passes": 244
+            },
+            {
+                "Player": "Mangled",
+                "CPP": 32374,
+                "LV": 26,
+                "Type": "Jumps",
+                "Passes": 294
+            },
+            {
+                "Player": "Szyris",
+                "CPP": 32058,
+                "LV": 23,
+                "Type": "Jumps",
+                "Passes": 266
+            },
+            {
+                "Player": "Middzy",
+                "CPP": 31219,
+                "LV": 27,
+                "Type": "Tech",
+                "Passes": 155
+            },
+            {
+                "Player": "Bunny",
+                "CPP": 15984,
+                "LV": 26,
+                "Type": "Jumps/Misc",
+                "Passes": 92
+            },
+            {
+                "Player": "Sheep",
+                "CPP": 14861,
+                "LV": 25,
+                "Type": "Tech",
+                "Passes": 182
+            },
+            {
+                "Player": "Bjo",
+                "CPP": 10364,
+                "LV": 21,
+                "Type": "Tech",
+                "Passes": 175
+            },
+            {
+                "Player": "OtherPatrick",
+                "CPP": 10279,
+                "LV": 22,
+                "Type": "Vibro",
+                "Passes": 104
+            },
+            {
+                "Player": "Kyuki",
+                "CPP": 9158,
+                "LV": 21,
+                "Type": "Jumps/Streams",
+                "Passes": 95
+            },
+            {
+                "Player": "Cabbage",
+                "CPP": 9139,
+                "LV": 24,
+                "Type": "Tech",
+                "Passes": 89
+            },
+            {
+                "Player": "Yabje",
+                "CPP": 5090,
+                "LV": 20,
+                "Type": "Tech",
+                "Passes": null
+            },
+            {
+                "Player": "Miitchel",
+                "CPP": 3535,
+                "LV": 23,
+                "Type": "Misc",
+                "Passes": 22
+            },
+            {
+                "Player": "Leaderpork",
+                "CPP": 3394,
+                "LV": 23,
+                "Type": "Miscellaneous",
+                "Passes": 56
+            },
+            {
+                "Player": "Remondv",
+                "CPP": 2683,
+                "LV": 19,
+                "Type": "Tech/Misc.",
+                "Passes": 70
+            }
+        ],
+        "Top Speed NL": [
+            {
+                "Player": "Mangled",
+                "BPM": 700,
+                "Category": "Jumps",
+                "LV": 25,
+                "Map": "Ainsi Bas La Vida"
+            },
+            {
+                "Player": "Bunny",
+                "BPM": 672,
+                "Category": "Vibro",
+                "LV": 24,
+                "Map": "Gravity Falls Opening Theme"
+            },
+            {
+                "Player": "Pancake",
+                "BPM": 640,
+                "Category": "Jumps",
+                "LV": 22,
+                "Map": "Undercover Martyn"
+            },
+            {
+                "Player": "Middzy",
+                "BPM": 640,
+                "Category": "Jumps",
+                "LV": 22,
+                "Map": "Undercover Martyn"
+            },
+            {
+                "Player": "Szyris",
+                "BPM": 600,
+                "Category": "Jumps",
+                "LV": 24,
+                "Map": "Righteous"
+            }
+        ]
+    },
+    "LV leaderboards": {
+        "LV 20 to 24": [
+            {
+                "LV": 20,
+                "Player": "Galaxymaster",
+                "First pass date": "30-11-2022",
+                "First pass map": "Ghoul"
+            },
+            {
+                "LV": 20,
+                "Player": "CoolingCloset",
+                "First pass date": "08-12-2022",
+                "First pass map": "Quinoa"
+            },
+            {
+                "LV": 20,
+                "Player": "Holykaes",
+                "First pass date": "11-03-2023",
+                "First pass map": "It's Been So Long"
+            },
+            {
+                "LV": 20,
+                "Player": "Tristren",
+                "First pass date": "25-04-2023",
+                "First pass map": "Quinoa"
+            },
+            {
+                "LV": 20,
+                "Player": "Pancake992",
+                "First pass date": "26-06-2023",
+                "First pass map": "Remnant of Souls"
+            },
+            {
+                "LV": 20,
+                "Player": "OtherPatrick",
+                "First pass date": "16-11-2023",
+                "First pass map": "Norgaard"
+            },
+            {
+                "LV": 20,
+                "Player": "Bjo",
+                "First pass date": "23-11-2023",
+                "First pass map": "Powa of Da Wildanes"
+            },
+            {
+                "LV": 20,
+                "Player": "BdRd",
+                "First pass date": "20-02-2024",
+                "First pass map": "Bruises V2"
+            },
+            {
+                "LV": 20,
+                "Player": "Szyris",
+                "First pass date": "20-07-2024",
+                "First pass map": "Wall of Death"
+            },
+            {
+                "LV": 20,
+                "Player": "Jul789",
+                "First pass date": "01-04-2025",
+                "First pass map": "Qivenchy"
+            },
+            {
+                "LV": 20,
+                "Player": "Tapir",
+                "First pass date": "10-04-2025",
+                "First pass map": "Bersekerz' Warfare 345"
+            },
+            {
+                "LV": 20,
+                "Player": "Yabje",
+                "First pass date": "11-04-2025",
+                "First pass map": "Lorelei"
+            },
+            {
+                "LV": 20,
+                "Player": "Middzy",
+                "First pass date": "03-01-2026",
+                "First pass map": "Digital Trash"
+            },
+            {
+                "LV": 20,
+                "Player": "Bunny",
+                "First pass date": "24-06-2026",
+                "First pass map": "Re-burbank"
+            },
+            {
+                "LV": 20,
+                "Player": "Mangled",
+                "First pass date": "20-07-2026",
+                "First pass map": "Two Clouds Split Apart The Sun"
+            },
+            {
+                "LV": 20,
+                "Player": "Cabbage",
+                "First pass date": "07-08-2026",
+                "First pass map": "Xeroa"
+            },
+            {
+                "LV": 20,
+                "Player": "Kyuki",
+                "First pass date": "16-08-2026",
+                "First pass map": "The Boy With The Black Eyes"
+            },
+            {
+                "LV": 20,
+                "Player": "Sheep",
+                "First pass date": "08-11-2026",
+                "First pass map": "21000 1900 670 300000000 21000 800 328 7000000000000000 28 21 20 607 360 300 506 780 2 50"
+            },
+            {
+                "LV": 21,
+                "Player": "BdRd",
+                "First pass date": "02-07-2022",
+                "First pass map": "An Artifice"
+            },
+            {
+                "LV": 21,
+                "Player": "Miitchel",
+                "First pass date": "23-07-2022",
+                "First pass map": "It's Been So Long"
+            },
+            {
+                "LV": 21,
+                "Player": "Pancake992",
+                "First pass date": "11-12-2022",
+                "First pass map": "Space Invaders"
+            },
+            {
+                "LV": 21,
+                "Player": "Holykaes",
+                "First pass date": "21-02-2023",
+                "First pass map": "An Artifice"
+            },
+            {
+                "LV": 21,
+                "Player": "Void",
+                "First pass date": "21-03-2023",
+                "First pass map": "Marenol"
+            },
+            {
+                "LV": 21,
+                "Player": "Fren",
+                "First pass date": "19-05-2023",
+                "First pass map": "Nhelv"
+            },
+            {
+                "LV": 21,
+                "Player": "CoolingCloset",
+                "First pass date": "29-11-2023",
+                "First pass map": "Kyuukou"
+            },
+            {
+                "LV": 21,
+                "Player": "OtherPatrick",
+                "First pass date": "17-12-2023",
+                "First pass map": "Die Very Rough"
+            },
+            {
+                "LV": 21,
+                "Player": "Szyris",
+                "First pass date": "08-09-2024",
+                "First pass map": "Nothing"
+            },
+            {
+                "LV": 21,
+                "Player": "Bjo",
+                "First pass date": "11-04-2025",
+                "First pass map": "Nhelv"
+            },
+            {
+                "LV": 21,
+                "Player": "Tapir",
+                "First pass date": "20-10-2025",
+                "First pass map": "HONK"
+            },
+            {
+                "LV": 21,
+                "Player": "Middzy",
+                "First pass date": "01-03-2026",
+                "First pass map": "Heartburn"
+            },
+            {
+                "LV": 21,
+                "Player": "Bunny",
+                "First pass date": "03-07-2026",
+                "First pass map": "Nokia Type Beat"
+            },
+            {
+                "LV": 21,
+                "Player": "Mangled",
+                "First pass date": "21-07-2026",
+                "First pass map": "No One Noticed"
+            },
+            {
+                "LV": 21,
+                "Player": "Cabbage",
+                "First pass date": "05-08-2026",
+                "First pass map": "Cha Cha Cha"
+            },
+            {
+                "LV": 21,
+                "Player": "Kyuki",
+                "First pass date": "18-08-2026",
+                "First pass map": "Novablast"
+            },
+            {
+                "LV": 21,
+                "Player": "Sheep",
+                "First pass date": "13-11-2026",
+                "First pass map": "Re: re: re: i made a snail pancake"
+            },
+            {
+                "LV": 22,
+                "Player": "WDG_Piepkicks",
+                "First pass date": "11-11-2022",
+                "First pass map": "Darkness Looms"
+            },
+            {
+                "LV": 22,
+                "Player": "Pancake992",
+                "First pass date": "03-03-2023",
+                "First pass map": "Fuck You I Am Very Andgy And Serious"
+            },
+            {
+                "LV": 22,
+                "Player": "Shashumga",
+                "First pass date": "12-05-2023",
+                "First pass map": "Doraemon"
+            },
+            {
+                "LV": 22,
+                "Player": "BdRd",
+                "First pass date": "06-06-2023",
+                "First pass map": "Body Rock"
+            },
+            {
+                "LV": 22,
+                "Player": "Holykaes",
+                "First pass date": "07-09-2023",
+                "First pass map": "Crake Addiction"
+            },
+            {
+                "LV": 22,
+                "Player": "OtherPatrick",
+                "First pass date": "16-11-2023",
+                "First pass map": "3.14"
+            },
+            {
+                "LV": 22,
+                "Player": "Szyris",
+                "First pass date": "02-10-2024",
+                "First pass map": "3.14"
+            },
+            {
+                "LV": 22,
+                "Player": "Tapir",
+                "First pass date": "09-09-2025",
+                "First pass map": "Mesmerizer"
+            },
+            {
+                "LV": 22,
+                "Player": "Middzy",
+                "First pass date": "19-06-2026",
+                "First pass map": "Undercover Martyn"
+            },
+            {
+                "LV": 22,
+                "Player": "Bunny",
+                "First pass date": "29-07-2026",
+                "First pass map": "Doraemon"
+            },
+            {
+                "LV": 22,
+                "Player": "Cabbage",
+                "First pass date": "11-08-2026",
+                "First pass map": "You're Fake as Fuck"
+            },
+            {
+                "LV": 22,
+                "Player": "Mangled",
+                "First pass date": "10-09-2026",
+                "First pass map": "Heaven's Rave S"
+            },
+            {
+                "LV": 22,
+                "Player": "Sheep",
+                "First pass date": "20-11-2026",
+                "First pass map": "Oshama Scramble!"
+            },
+            {
+                "LV": 23,
+                "Player": "Miitchel",
+                "First pass date": "24-07-2022",
+                "First pass map": "Maniera"
+            },
+            {
+                "LV": 23,
+                "Player": "Pancake992",
+                "First pass date": "26-02-2023",
+                "First pass map": "Night Raid With A Dragon"
+            },
+            {
+                "LV": 23,
+                "Player": "Holykaes",
+                "First pass date": "11-04-2023",
+                "First pass map": "Mystery Circles Ultra / U.U.F.O"
+            },
+            {
+                "LV": 23,
+                "Player": "BdRd",
+                "First pass date": "21-02-2024",
+                "First pass map": "No No Night Core"
+            },
+            {
+                "LV": 23,
+                "Player": "Szyris",
+                "First pass date": "19-08-2024",
+                "First pass map": "ADHD"
+            },
+            {
+                "LV": 23,
+                "Player": "Tapir",
+                "First pass date": "17-03-2026",
+                "First pass map": "If There Was An Endpoint"
+            },
+            {
+                "LV": 23,
+                "Player": "Middzy",
+                "First pass date": "28-06-2026",
+                "First pass map": "My War"
+            },
+            {
+                "LV": 23,
+                "Player": "Cabbage",
+                "First pass date": "08-08-2026",
+                "First pass map": "Talk to US"
+            },
+            {
+                "LV": 23,
+                "Player": "Leaderpork",
+                "First pass date": "15-08-2026",
+                "First pass map": "World's Smallest Violin"
+            },
+            {
+                "LV": 23,
+                "Player": "Mangled",
+                "First pass date": "14-09-2026",
+                "First pass map": "Hamburgers and Egg and Cheese"
+            },
+            {
+                "LV": 23,
+                "Player": "Sheep",
+                "First pass date": "20-11-2026",
+                "First pass map": "Guttercase 68"
+            },
+            {
+                "LV": 24,
+                "Player": "Pancake992",
+                "First pass date": "26-06-2023",
+                "First pass map": "Sweet Compote"
+            },
+            {
+                "LV": 24,
+                "Player": "BdRd",
+                "First pass date": "26-07-2023",
+                "First pass map": "Xronial Xero"
+            },
+            {
+                "LV": 24,
+                "Player": "Holykaes",
+                "First pass date": "27-11-2023",
+                "First pass map": "Ludicrous Speed"
+            },
+            {
+                "LV": 24,
+                "Player": "Tapir",
+                "First pass date": "09-03-2026",
+                "First pass map": "Berserkerz' Warfare 345"
+            },
+            {
+                "LV": 24,
+                "Player": "Middzy",
+                "First pass date": "18-03-2026",
+                "First pass map": "Pitch Fucker"
+            },
+            {
+                "LV": 24,
+                "Player": "Bunny",
+                "First pass date": "29-08-2026",
+                "First pass map": "Gravity Falls Opening Theme"
+            },
+            {
+                "LV": 24,
+                "Player": "Mangled",
+                "First pass date": "04-10-2026",
+                "First pass map": "Sister"
+            },
+            {
+                "LV": 24,
+                "Player": "Cabbage",
+                "First pass date": "08-11-2026",
+                "First pass map": "Bubble"
+            }
+        ],
+        "LV 25 to 29": [
+            {
+                "LV": 25,
+                "Player": "Pancake992",
+                "First pass date": "13-06-2024",
+                "First pass map": "Mariana Trench Town Of Atlanta"
+            },
+            {
+                "LV": 25,
+                "Player": "BdRd",
+                "First pass date": "13-07-2024",
+                "First pass map": "Banger A.F. Broooo!!!"
+            },
+            {
+                "LV": 25,
+                "Player": "Holykaes",
+                "First pass date": "08-12-2024",
+                "First pass map": "Quasar Dreams"
+            },
+            {
+                "LV": 25,
+                "Player": "Tapir",
+                "First pass date": "10-01-2026",
+                "First pass map": "I Hate What I Am"
+            },
+            {
+                "LV": 25,
+                "Player": "Middzy",
+                "First pass date": "11-05-2026",
+                "First pass map": "Banger A.F. Broooo!!!"
+            },
+            {
+                "LV": 25,
+                "Player": "Bunny",
+                "First pass date": "10-11-2026",
+                "First pass map": "Flare"
+            },
+            {
+                "LV": 25,
+                "Player": "Sheep",
+                "First pass date": "14-11-2026",
+                "First pass map": "IRIS OUT"
+            },
+            {
+                "LV": 25,
+                "Player": "Mangled",
+                "First pass date": "25-11-2026",
+                "First pass map": "Ainsi Bas La Vida"
+            },
+            {
+                "LV": 26,
+                "Player": "BdRd",
+                "First pass date": "10-06-2024",
+                "First pass map": "Angel Shot"
+            },
+            {
+                "LV": 26,
+                "Player": "Pancake992",
+                "First pass date": "20-06-2024",
+                "First pass map": "Mariana Trench Entering Hell"
+            },
+            {
+                "LV": 26,
+                "Player": "Holykaes",
+                "First pass date": "28-06-2024",
+                "First pass map": "Big Head Banging"
+            },
+            {
+                "LV": 26,
+                "Player": "Tapir",
+                "First pass date": "20-02-2026",
+                "First pass map": "PISSCORD"
+            },
+            {
+                "LV": 26,
+                "Player": "Middzy",
+                "First pass date": "16-05-2026",
+                "First pass map": "What The Dog Doin?"
+            },
+            {
+                "LV": 26,
+                "Player": "Bunny",
+                "First pass date": "25-11-2026",
+                "First pass map": "Timber"
+            },
+            {
+                "LV": 26,
+                "Player": "Mangled",
+                "First pass date": "01-12-2026",
+                "First pass map": "Corrupted"
+            },
+            {
+                "LV": 27,
+                "Player": "BdRd",
+                "First pass date": "13-07-2024",
+                "First pass map": "Berserkerz' Warfare 345"
+            },
+            {
+                "LV": 27,
+                "Player": "Pancake992",
+                "First pass date": "20-09-2024",
+                "First pass map": "[][][][][][][][][][][][][][][][][][][][][][][][]"
+            },
+            {
+                "LV": 27,
+                "Player": "Holykaes",
+                "First pass date": "27-08-2025",
+                "First pass map": "True DJ MAG top ranker's song"
+            },
+            {
+                "LV": 27,
+                "Player": "Tapir",
+                "First pass date": "15-06-2026",
+                "First pass map": "Talk to US"
+            },
+            {
+                "LV": 28,
+                "Player": "Holykaes",
+                "First pass date": "09-12-2024",
+                "First pass map": "Omgyjya Switch 7"
+            },
+            {
+                "LV": 28,
+                "Player": "BdRd",
+                "First pass date": "07-08-2025",
+                "First pass map": "Stasis"
+            },
+            {
+                "LV": 29,
+                "Player": "BdRd",
+                "First pass date": "24-01-2025",
+                "First pass map": "I Should Be Over All The Butterflies"
+            },
+            {
+                "LV": 29,
+                "Player": "Holykaes",
+                "First pass date": "08-03-2026",
+                "First pass map": "Dripension"
+            }
+        ],
+        "LV 30 to 34": [
+            {
+                "LV": 30,
+                "Player": "BdRd",
+                "First pass date": "07-04-2025",
+                "First pass map": "Take A Hint"
+            },
+            {
+                "LV": 30,
+                "Player": "BdRd",
+                "First pass date": "25-06-2026",
+                "First pass map": "Angel Shot V2"
+            },
+            {
+                "LV": 30,
+                "Player": "BdRd",
+                "First pass date": "26-07-2026",
+                "First pass map": "Big Town Banky Blaine's Rockabilly BBQ"
+            },
+            {
+                "LV": 31,
+                "Player": "BdRd",
+                "First pass date": "26-08-2026",
+                "First pass map": "1 Minute Freestyle"
+            },
+            {
+                "LV": 31,
+                "Player": "BdRd",
+                "First pass date": "27-08-2026",
+                "First pass map": "One Last Kiss"
+            },
+            {
+                "LV": 31,
+                "Player": "Tapir",
+                "First pass date": "18-11-2026",
+                "First pass map": "ＰＡＰＥＲＣＵＴＳ"
+            },
+            {
+                "LV": 32,
+                "Player": "BdRd",
+                "First pass date": "01-08-2026",
+                "First pass map": "Take A Hint"
+            },
+            {
+                "LV": 33,
+                "Player": null,
+                "First pass date": null,
+                "First pass map": null
+            },
+            {
+                "LV": 34,
+                "Player": null,
+                "First pass date": null,
+                "First pass map": null
+            }
+        ]
+    }
+}

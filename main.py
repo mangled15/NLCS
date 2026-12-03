@@ -181,8 +181,7 @@ async def first_clears(interaction: discord.Interaction):
         emoji = discord.utils.get(bot.emojis, name=f"lvl{lvl}")
 
         desc += (
-            f"{emoji}\n"
-            f"{player} | {date}\n"
+            f"{emoji} {player} | {date}"
             f"[{map}](https://beatsaver.com/?q={maplink}) | {category}\n"
             f"Total players: {total_players}\n"
         )
@@ -191,6 +190,37 @@ async def first_clears(interaction: discord.Interaction):
         title="First clears NLCS",
         description=desc
     )
+    await interaction.response.send_message(embed=embed)
+
+@bot.tree.command(name="category", description="Display the category leaderboard")
+async def category(interaction: discord.Interaction):
+    with open("completeCS.json", "r" ,encoding="utf-8") as f:
+        data = json.load(f)
+        
+    passes = data["Leaderboards"]["Category Leaderboard"]
+
+    desc = ""
+
+    for p in passes:
+        type = p["Category"]
+        player = p["Player"]
+        lvl = p["LV"]
+        map = p["Map"]
+        date = p["Date"]
+
+        mapLink = map.replace(" ", "%20")
+
+        emoji = discord.utils.get(bot.emojis, name=f"lvl{lvl}")
+        desc += (
+            f"{type}: {player} {emoji} "
+            f"[{map}](https://beatsaver.com/?q={mapLink}) | {date}\n"
+        )
+
+    embed=discord.Embed(
+        title="Category leaderboard",
+        description=desc
+    )
+
     await interaction.response.send_message(embed=embed)
 
 bot.run(os.getenv('TOKEN'))
