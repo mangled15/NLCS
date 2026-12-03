@@ -132,7 +132,11 @@ async def get_level(interaction: discord.Interaction, level: app_commands.Range[
     for f in d:
         if f["LV"] == level:
             if f["First pass map"]:
-                first_pass_maps += f"{f["First pass map"]}\n"
+                mapName = f["First pass map"]
+                if len(mapName) > 30:
+                    first_pass_maps += f"{mapName[:30]}...\n"
+                else:
+                    first_pass_maps += f"{f["First pass map"]}\n"
             else:
                 first_pass_maps += "?\n"
 
