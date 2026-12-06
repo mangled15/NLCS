@@ -38,6 +38,22 @@ async def fetch(interaction: discord.Interaction):
         )
         return
 
+    await interaction.response.defer(ephemeral=True) # chatgpt
+
+    categorys = {
+        1: "Vibro",
+        2: "Tech",
+        3: "Streams",
+        5: "Jumps", # <3
+        10: "Miscellaneous"
+    }
+
+    vibro = 0
+    tech = 0
+    streams = 0
+    jumps = 0
+    miscellaneous = 0
+    
     base_url = "https://api-dev.guildsaber.com/"
 
     with open("users.json", "r") as f:
@@ -57,25 +73,49 @@ async def fetch(interaction: discord.Interaction):
         cpp_data = cpp_response.json()
         ranked_data = ranked_response.json()
         
-        username = player_data['playerInfo']['username']
-        total_cpp = round(cpp_data['simplePointsWithRank'][0]['points'], 1)
-        
         if ranked_data['data'] != []:
+            username = player_data['playerInfo']['username']
+            total_cpp = round(cpp_data['simplePointsWithRank'][0]['points'], 1)
+            rank = cpp_data['simplePointsWithRank'][0]['rank']
             highest_pass = ranked_data['data'][0]['rankedMap']['rating']['diffStar']
+
+            for i, c in enumerate(cpp_data['simplePointsWithRank'], 0):
+                if i == 0:
+                    continue
+
+                if c['pointId'] == 1 and c['categoryId']:
+                    print(c)
+                    if c['categoryId'] == 1:
+                        vibro = c['points']
+                    if c['categoryId'] == 2:
+                        tech = c['points']
+                    if c['categoryId'] == 3:
+                        streams = c['points']
+                    if c['categoryId'] == 5:
+                        jumps = c['points']
+                    if c['categoryId'] == 10:
+                        miscellaneous = c['points']
+
         else:
             highest_pass = 0
         try:
             NLCS_data['Players'].append({
                 "name": username,
                 "cpp": total_cpp,
-                "lvl": highest_pass
+                "rank": rank,
+                "lvl": highest_pass,
+                "vibro": vibro,
+                "tech": tech,
+                "streams": streams,
+                "jumps": jumps,
+                "miscellaneous": miscellaneous
             })
         except:
             print(f"error adding {id}")
             
-        print(f"Fetched for id {id}")
+        print(f"Fetched for id {id}, {username}")
         
-    NLCS_data['Players'] = sorted_players = sorted(
+    NLCS_data['Players'] = sorted(
         NLCS_data['Players'],
         key=lambda player: player['cpp'],
         reverse=True
@@ -89,7 +129,7 @@ async def fetch(interaction: discord.Interaction):
         bot_message += (
             f"{id} "
         )
-    await interaction.response.send_message(f"Successfully fetched for ids: {bot_message}", ephemeral=True)
+    await interaction.followup.send(f"Successfully fetched for ids: {bot_message}", ephemeral=True)
     
 
 @bot.tree.command(name="register", description="Register your id to be added to the data")
